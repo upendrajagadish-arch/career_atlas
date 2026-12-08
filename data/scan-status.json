@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "lastScanned": "2026-12-08T13:50:51.156Z",
+  "lastScanned": "2026-12-08T21:54:05.623Z",
   "trigger": "schedule",
   "date": "2026-12-08",
-  "durationSec": 932,
+  "durationSec": 1023,
   "totals": {
-    "jobs": 76,
-    "newToday": 19,
+    "jobs": 72,
+    "newToday": 17,
     "companiesWithJobs": 29,
     "trackedCompanies": 100,
-    "events": 64,
-    "requests": 5700
+    "events": 63,
+    "requests": 5697
   },
   "errorCount": 247,
-  "previousJobs": 65
+  "previousJobs": 76
 }
