@@ -75,7 +75,7 @@ function renderSession(s) {
   slot.hidden = false;
   slot.innerHTML = s.kind === 'demo'
     ? `<span class="sess demo" title="Demo ends and signs out at zero"><b id="demoClock">${clockText(remain(s))}</b><small>demo left</small></span><button type="button" class="icon-btn" id="btnLogout">Sign out</button>`
-    : `<span class="sess">${esc(s.name)}</span>${admin ? `<button type="button" class="icon-btn" id="btnApprove">Approvals${pending ? ` <b class="badge">${pending}</b>` : ''}</button>` : ''}<button type="button" class="icon-btn" id="btnLogout">Sign out</button>`;
+    : `<span class="sess">${gateEsc(s.name)}</span>${admin ? `<button type="button" class="icon-btn" id="btnApprove">Approvals${pending ? ` <b class="badge">${pending}</b>` : ''}</button>` : ''}<button type="button" class="icon-btn" id="btnLogout">Sign out</button>`;
   document.getElementById('btnLogout').onclick = () => { saveSession(null); closeApp(s.kind === 'demo' ? 'Signed out of the demo.' : 'Signed out.'); };
   const ap = document.getElementById('btnApprove');
   if (ap) ap.onclick = openApprovals;
@@ -97,7 +97,7 @@ function endDemo() {
   closeApp('The 1-hour demo has ended. You have been signed out.');
   showPanel('demo');
 }
-function esc(v) {
+function gateEsc(v) {
   return String(v || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
@@ -132,7 +132,7 @@ function paintApprovals() {
   if (!body) return;
   const list = users().filter(u => u.role !== 'admin');
   if (!list.length) { body.innerHTML = '<p class="muted">No access requests yet.</p>'; return; }
-  body.innerHTML = `<div class="approve-list">${list.map(u => `<article class="approve-row"><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div><span class="jb-tag">${esc(u.status)}</span><div class="jb-act">${u.status === 'approved' ? '' : `<button type="button" class="chip-btn primary" data-approve="yes:${esc(u.id)}">Permit</button>`}${u.status === 'denied' ? '' : `<button type="button" class="chip-btn" data-approve="no:${esc(u.id)}">Deny</button>`}</div></article>`).join('')}</div>`;
+  body.innerHTML = `<div class="approve-list">${list.map(u => `<article class="approve-row"><div><b>${gateEsc(u.name)}</b><small>${gateEsc(u.email)}</small></div><span class="jb-tag">${gateEsc(u.status)}</span><div class="jb-act">${u.status === 'approved' ? '' : `<button type="button" class="chip-btn primary" data-approve="yes:${gateEsc(u.id)}">Permit</button>`}${u.status === 'denied' ? '' : `<button type="button" class="chip-btn" data-approve="no:${gateEsc(u.id)}">Deny</button>`}</div></article>`).join('')}</div>`;
 }
 
 async function boot() {
