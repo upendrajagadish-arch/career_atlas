@@ -528,7 +528,14 @@
   "tenable": [],
   "teleperformance": [],
   "swissre": [],
-  "thoughtworks": [],
+  "thoughtworks": [
+   {
+    "ats": "ashby",
+    "slug": "thoughtworks",
+    "india": 1,
+    "total": 54
+   }
+  ],
   "tripledart": [],
   "uber": [],
   "ubs": [],
