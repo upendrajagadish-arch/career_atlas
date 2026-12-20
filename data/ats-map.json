@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:24:27.743Z",
+ "generatedAt": "2026-12-20T08:50:21.188Z",
  "boards": {
   "adp": [],
   "adlift": [],
@@ -10,16 +10,16 @@
    {
     "ats": "greenhouse",
     "slug": "6sense",
-    "india": 11,
-    "total": 38
+    "india": 9,
+    "total": 35
    }
   ],
   "airbnb": [
    {
     "ats": "greenhouse",
     "slug": "airbnb",
-    "india": 8,
-    "total": 179
+    "india": 7,
+    "total": 189
    }
   ],
   "abcconsultants": [],
@@ -30,8 +30,8 @@
    {
     "ats": "workable",
     "slug": "apna",
-    "india": 130,
-    "total": 161
+    "india": 63,
+    "total": 77
    }
   ],
   "adeccoindia": [],
@@ -93,8 +93,8 @@
    {
     "ats": "lever",
     "slug": "cred",
-    "india": 6,
-    "total": 6
+    "india": 14,
+    "total": 14
    }
   ],
   "credright": [],
@@ -117,7 +117,7 @@
     "ats": "greenhouse",
     "slug": "databricks",
     "india": 42,
-    "total": 802
+    "total": 745
    }
   ],
   "dunzo": [],
@@ -153,15 +153,15 @@
     "ats": "greenhouse",
     "slug": "fourkites",
     "india": 4,
-    "total": 12
+    "total": 13
    }
   ],
   "freshworks": [
    {
     "ats": "smartrecruiters",
     "slug": "freshworks",
-    "india": 24,
-    "total": 24
+    "india": 25,
+    "total": 25
    }
   ],
   "fyle": [],
@@ -187,8 +187,8 @@
    {
     "ats": "recruitee",
     "slug": "fullcreative",
-    "india": 3,
-    "total": 3
+    "india": 1,
+    "total": 1
    }
   ],
   "gofrugal": [],
@@ -200,8 +200,8 @@
    {
     "ats": "greenhouse",
     "slug": "groww",
-    "india": 11,
-    "total": 11
+    "india": 10,
+    "total": 10
    }
   ],
   "garudaaerospace": [],
@@ -216,8 +216,8 @@
    {
     "ats": "greenhouse",
     "slug": "highradius",
-    "india": 35,
-    "total": 63
+    "india": 33,
+    "total": 62
    }
   ],
   "honeywell": [],
@@ -231,8 +231,8 @@
    {
     "ats": "lever",
     "slug": "hevodata",
-    "india": 40,
-    "total": 41
+    "india": 39,
+    "total": 39
    }
   ],
   "hakunamatatasolutions": [],
@@ -246,8 +246,8 @@
    {
     "ats": "greenhouse",
     "slug": "inmobi",
-    "india": 38,
-    "total": 68
+    "india": 30,
+    "total": 56
    }
   ],
   "inovies": [],
@@ -313,8 +313,8 @@
    {
     "ats": "lever",
     "slug": "meesho",
-    "india": 61,
-    "total": 62
+    "india": 63,
+    "total": 64
    }
   ],
   "lynklogistics": [],
@@ -324,8 +324,8 @@
    {
     "ats": "lever",
     "slug": "mindtickle",
-    "india": 16,
-    "total": 17
+    "india": 17,
+    "total": 18
    },
    {
     "ats": "smartrecruiters",
@@ -359,8 +359,8 @@
    {
     "ats": "greenhouse",
     "slug": "observeai",
-    "india": 4,
-    "total": 8
+    "india": 3,
+    "total": 7
    },
    {
     "ats": "bamboo",
@@ -407,7 +407,7 @@
     "ats": "lever",
     "slug": "pocketfm",
     "india": 2,
-    "total": 14
+    "total": 10
    }
   ],
   "prodapt": [],
@@ -451,8 +451,8 @@
    {
     "ats": "ashby",
     "slug": "sarvam",
-    "india": 48,
-    "total": 48
+    "india": 45,
+    "total": 45
    }
   ],
   "signoz": [],
@@ -467,8 +467,8 @@
    {
     "ats": "ashby",
     "slug": "snowflake",
-    "india": 17,
-    "total": 411
+    "india": 11,
+    "total": 404
    }
   ],
   "sidsfarm": [],
@@ -489,8 +489,8 @@
    {
     "ats": "smartrecruiters",
     "slug": "sutherland",
-    "india": 54,
-    "total": 55
+    "india": 64,
+    "total": 65
    }
   ],
   "socitgnraleglobalsolutioncentre": [],
@@ -499,8 +499,8 @@
    {
     "ats": "smartrecruiters",
     "slug": "swiggy",
-    "india": 78,
-    "total": 134
+    "india": 89,
+    "total": 136
    }
   ],
   "teamlease": [],
@@ -521,8 +521,8 @@
    {
     "ats": "ashby",
     "slug": "tekion",
-    "india": 57,
-    "total": 81
+    "india": 31,
+    "total": 55
    }
   ],
   "tenable": [],
@@ -607,7 +607,7 @@
    {
     "ats": "greenhouse",
     "slug": "zenoti",
-    "india": 30,
+    "india": 29,
     "total": 51
    }
   ],
@@ -629,8 +629,8 @@
    {
     "ats": "greenhouse",
     "slug": "wppmedia",
-    "india": 64,
-    "total": 788
+    "india": 63,
+    "total": 855
    }
   ],
   "zoho": [],
@@ -639,8 +639,8 @@
    {
     "ats": "lever",
     "slug": "zeta",
-    "india": 28,
-    "total": 33
+    "india": 26,
+    "total": 32
    }
   ],
   "zuper": [],
